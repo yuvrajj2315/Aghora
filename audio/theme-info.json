@@ -1,0 +1,15 @@
+{
+  "title": "AGHORA — Signature Theme",
+  "durationSec": 177,
+  "loopSec": 53.3333,
+  "loopPreRollSec": 1,
+  "bpm": 72,
+  "key": "D major / B minor",
+  "stems": {
+    "bed": 782263,
+    "piano": 782263,
+    "pulse": 782263,
+    "air": 782263,
+    "resolve": 266605
+  }
+}
